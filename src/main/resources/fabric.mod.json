@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "scarbound",
+  "version": "${version}",
+  "name": "Scarbound",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "unlicense",
+  "icon": "assets/scarbound/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "dev.iseal.scarbound.client.ScarboundClient"
+    ],
+    "main": [
+      "dev.iseal.scarbound.Scarbound"
+    ]
+  },
+  "mixins": [
+    "scarbound.mixins.json",
+    {
+      "config": "scarbound.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
